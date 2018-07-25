@@ -1,0 +1,3 @@
+# About
+
+EvilPortal is a [captive portal](https://en.wikipedia.org/wiki/Captive_portal) module for the [Hak5](hak5.org) [Wifi Pineapple](wifipineapple.com). It was originally based on [NoDogSplash](https://github.com/nodogsplash/nodogsplash) but has since been rewritten to just use iptables. EvilPortal can be downloaded from the module manager on your Pineapple. This wiki aims to cover topics ranging from basic setup to more advanced use cases.
